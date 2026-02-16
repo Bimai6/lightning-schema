@@ -1,47 +1,64 @@
-body{
+body {
     background-color: rgb(161, 160, 160);
     font-family: 'Courier New', Courier, monospace;
     padding: 0;
     margin: 0;
-}
-
-header{
+    width: 100vw;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
-    font-size: 2rem;
-    margin-bottom: 10px;
-}
-
-main{
-    display: flex;
-    justify-content: center;
-    height: 70vh;
     align-items: center;
     flex-direction: column;
+    box-sizing: border-box;
 }
 
-#btn-container{
-    margin: 20px;
+header {
+    display: flex;
+    justify-content: center;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    margin-bottom: 10px;
+    text-align: center;
 }
 
-button{
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 90vw;
+    max-width: 1200px;
+    height: auto; 
+    gap: 20px;
+}
+
+button {
     background-color: black;
     color: white;
     font-family: 'Courier New', Courier, monospace;
-    padding: 10px 20px;
+    padding: clamp(8px, 1vw, 15px) clamp(12px, 2vw, 25px);
     border-radius: 15px;
-    font-size: 1rem;
+    font-size: clamp(0.8rem, 1vw, 1.2rem);
+    cursor: pointer;
 }
 
-#schema-container{
+#schema-container {
     display: grid;
     grid-template-columns: repeat(9, 1fr);
-    grid-gap: 10px;
+    grid-gap: 5px;
+    width: 100%;
+    max-width: 1000px; 
 }
 
-.schema-cell{
-    aspect-ratio: 1;
+.schema-cell {
+    aspect-ratio: 1;        
+    width: 100%;             
+    max-width: 80px;         
     border: 1px solid black;
-    max-width: 4rem;
-    font-size: 0.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(0.5rem, 1vw, 0.9rem); 
+    text-align: center;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
 }
