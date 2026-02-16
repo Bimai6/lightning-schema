@@ -8,25 +8,40 @@ body{
 header{
     display: flex;
     justify-content: center;
-    font-size: 35px;
+    font-size: 2rem;
+    margin-bottom: 10px;
 }
 
 main{
     display: flex;
     justify-content: center;
+    height: 70vh;
+    align-items: center;
+    flex-direction: column;
+}
+
+#btn-container{
+    margin: 20px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 1rem;
 }
 
 #schema-container{
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(9, 1fr);
     grid-gap: 10px;
-    width: 30vw;
-    height: 50vh;
 }
 
-.schema-grid{
+.schema-cell{
     aspect-ratio: 1;
     border: 1px solid black;
-    max-width: 80px;
-    max-height: 80px;
+    max-width: 4rem;
+    font-size: 0.8rem;
 }
