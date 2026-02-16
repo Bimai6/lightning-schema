@@ -100,7 +100,6 @@ let currentScheme = 0;
 
 btn.addEventListener("click", function(){
 
-  // Resetear todas las celdas
   cells.forEach(cell => {
     cell.style.backgroundColor = "";
   });
