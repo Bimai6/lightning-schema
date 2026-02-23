@@ -1,16 +1,16 @@
 const schemes = [
 
-  // 1 - Azul, Amarillo, Rojo
+  // 1 - Rojo, Amarillo, Cyan
+  [1,1,3,6,6,7,5,8],  
+
+  // 2 - Ámbar, Azul, Magenta
+  [2,2,6,3,5,5,8,1],
+  
+  // 3 - Azul, Rosa, Amarillo
+  [6,6,7,4,7,2,3,5], 
+
+  // 4 - Azul, Amarillo, Rojo
   [6,6,3,5,8,2,1,3],  
-
-  // 2 - Magenta, Cyan, Ámbar
-  [8,8,5,3,6,1,2,5],  
-
-  // 3 - Ámbar, Azul, Rosa
-  [2,2,6,8,7,5,7,8],  
-
-  // 4 - Rojo, Magenta, Cyan
-  [1,1,8,6,2,3,5,2],  
 
   // 5 - Cyan, Ámbar, Azul
   [5,5,2,1,3,2,6,7],  
@@ -66,7 +66,7 @@ const schemes = [
 
 const container = document.getElementById("schema-container");
 const colors = ["blanco", "rojo", "ámbar", "amarillo", "verde", "cyan", "azul", "rosa", "magenta"];
-const lights = ["hexa", "jaula", "pares", "beam stg", "beam ws", "acl", "laser", "spots"];
+const lights = ["hexa", "jaula", "pares", "beam ws", "beam stg", "acl", "laser", "spots"];
 
 const cells = [];
 for (let i = 0; i < lights.length; i++) {
